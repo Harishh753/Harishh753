@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Harish👋
 
-<!--
-**Harishh753/Harishh753** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Associate Engineer | Python | API | MySQL | Automation
+🚀 Built workflow automation systems reducing manual efforts
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- Python, MySQL, REST APIs
+- Automation, Testing, Backend Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Featured Projects
+- Redmine Workflow Automation System
+- API Testing Framework
+- Employee Dashboard
+
+## 📫 Connect
+- LinkedIn: <https://www.linkedin.com/in/harish-pareek-2027bb219>
